@@ -1,0 +1,29 @@
+# --- Secrets: never commit these ---
+.env
+.env.*
+!.env.example
+
+# --- Personal data: your real profile, generated drafts, the tracker DB ---
+profile.json
+drafts/
+*.db
+*.sqlite
+*.sqlite3
+*.ics
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# --- Tools ---
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
