@@ -1,0 +1,26 @@
+[project]
+name = "jobagent"
+version = "0.1.0"
+description = "An AI agent that reads a job posting and prepares application drafts for human review."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.23,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["jobagent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

@@ -1,0 +1,27 @@
+{
+  "name": "Ana Example",
+  "headline": "Python developer with a background in chemistry",
+  "location": "Mexico City, Mexico",
+  "languages": ["Spanish (native)", "English (B2)"],
+  "contact": {
+    "email": "ana.example@example.com",
+    "phone": "5512345678",
+    "github": "https://github.com/ana-example"
+  },
+  "skills": ["Python", "pandas", "SQL", "Git", "pytest", "data analysis", "scientific computing"],
+  "experience": [
+    {
+      "role": "Research Assistant",
+      "organization": "Example University",
+      "start": "2021-01",
+      "end": "2023-06",
+      "highlights": [
+        "Wrote Python scripts to clean and analyze lab data",
+        "Automated weekly reports with pandas"
+      ]
+    }
+  ],
+  "education": [
+    {"degree": "BSc Chemistry", "institution": "Example University", "year": 2020}
+  ]
+}
